@@ -1,16 +1,132 @@
-# React + Vite
+# 💳 Banking Landing Page UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern Banking Landing Page UI built with **React**, **Tailwind CSS**, and **Vite**.
 
-Currently, two official plugins are available:
+This project was created while learning **React.js and Tailwind CSS** through the Sheryians Coding School React course. The main goal was to understand component-based development, reusable UI, and Tailwind CSS utility classes by recreating a modern landing page.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Modern Banking Landing Page UI
+- Reusable React Components
+- Responsive Layout
+- Dynamic Card Rendering using Props
+- Horizontal Scroll Cards
+- Clean Folder Structure
+- Tailwind CSS Styling
+- Remix Icons Integration
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+- React.js
+- Tailwind CSS
+- Vite
+- JavaScript (ES6+)
+- Remix Icons
+
+---
+
+## 📂 Project Structure
+
+```text
+src
+│
+├── components
+│   ├── section1
+│   │   ├── Navbar.jsx
+│   │   ├── LeftContent.jsx
+│   │   ├── RightContent.jsx
+│   │   ├── RightCard.jsx
+│   │   ├── RightCardContent.jsx
+│   │   ├── Page1Content.jsx
+│   │   └── Section1.jsx
+│   │
+│   └── section2
+│       └── Section2.jsx
+│
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+---
+
+## 📸 Preview
+
+> Add screenshots of your project here.
+
+Example:
+
+- Homepage
+- Cards Section
+- Responsive View
+
+---
+
+## ⚙️ Installation
+
+Clone the repository
+
+```bash
+git clone <your-repository-link>
+```
+
+Go to the project folder
+
+```bash
+cd Uiproject
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Start the development server
+
+```bash
+npm run dev
+```
+
+---
+
+## 📚 What I Learned
+
+Through this project, I practiced:
+
+- Building reusable React components
+- Passing data using Props
+- Rendering UI with `map()`
+- Organizing React project structure
+- Styling with Tailwind CSS
+- Flexbox layouts
+- Absolute & Relative Positioning
+- Responsive Design Principles
+
+---
+
+## 🎯 Future Improvements
+
+- Add full responsiveness
+- Improve animations
+- Enhance accessibility
+- Add smooth scrolling effects
+- Optimize UI spacing and typography
+
+---
+
+## 🙌 Acknowledgements
+
+This project was built as part of my learning journey while following the **React.js Course by Sheryians Coding School**.
+
+The implementation and debugging were completed as hands-on practice to strengthen my React and Tailwind CSS skills.
+
+---
+
+## 📬 Connect With Me
+
+LinkedIn: *(www.linkedin.com/in/khushi-singh1706)*
